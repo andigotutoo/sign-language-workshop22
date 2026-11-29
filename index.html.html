@@ -1,0 +1,234 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>수어 학습 | 협력 워크시트</title>
+<style>
+:root{--bg:#f5f7f6;--ink:#152c30;--muted:#5b7377;--line:#d9e4df;--mint:#087968;--mintp:#e4f5ee;--blue:#eaf0fa;--white:#fff;--warn:#9b5a09;--shadow:0 8px 26px #0d3c3610}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.55}button,input,textarea,select{font:inherit}button{cursor:pointer}a{color:#087968}header{background:#103d3c;color:#fff;padding:27px max(20px,calc((100% - 1120px)/2));position:relative;overflow:hidden}header:after{content:"";position:absolute;background:#ffffff09;width:410px;height:410px;border-radius:50%;right:-70px;top:-260px;pointer-events:none}.eyebrow{font-size:12px;letter-spacing:.17em;color:#b2ddd0;font-weight:800}header h1{font-size:clamp(25px,3.5vw,39px);margin:5px 0 5px;letter-spacing:-.045em}header p{margin:0;color:#d1e5df;font-size:14px}.wrap{max-width:1120px;margin:24px auto 60px;padding:0 18px}.topbar{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap;padding:14px 18px;background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow);margin-bottom:18px}.fieldinline{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.mini{font-size:12px;color:var(--muted)}.tag{display:inline-block;border:1px solid #b8d5ca;border-radius:25px;padding:5px 10px;font-size:12px;font-weight:750;background:var(--mintp);color:#07634e}.tag.gray{background:#eff1f2;color:#647476;border-color:#ddd}.tag.orange{background:#fff3e0;color:#935614;border-color:#eed4a0}.pill{background:#f0f6f3;padding:7px 11px;border-radius:8px;border:1px solid var(--line);color:var(--ink)}.layout{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(340px,.87fr);gap:18px;align-items:start}.stack{display:grid;gap:17px}.panel{background:var(--white);padding:23px;border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}.panel h2{font-size:20px;letter-spacing:-.035em;margin:0}.panel .desc{font-size:13px;color:var(--muted);margin:5px 0 14px}.sectiontop{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-bottom:9px}.number{font-size:12px;font-weight:850;color:var(--mint);letter-spacing:.09em}h3{font-size:15px;margin:18px 0 7px}.label{display:block;font-size:13px;font-weight:800;margin:13px 0 5px}textarea,input[type=text],input[type=url],select{width:100%;border:1px solid #c4d7d1;background:#fff;border-radius:9px;padding:10px 12px;color:var(--ink);outline:0}textarea:focus,input:focus,select:focus{border-color:#00866e;box-shadow:0 0 0 3px #20b69c1b}textarea{min-height:83px;resize:vertical}.q{padding:13px 0;border-bottom:1px solid #ecf1ee}.q:last-child{border:0}.q p{font-size:13px;font-weight:700;margin:0 0 8px}.q textarea{min-height:73px}.help{font-size:12px;color:var(--muted)}.chips{display:flex;gap:7px;flex-wrap:wrap}.team-btn{border:1px solid #b9d3c9;background:#fff;padding:9px 14px;border-radius:10px;font-weight:800;color:#345650}.team-btn.active{background:#086e5e;color:white;border-color:#086e5e}.choose{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.diagnostic{display:grid;gap:0}.rowcheck{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.7fr);gap:10px;border-bottom:1px solid #e7efeb;padding:13px 0;align-items:center}.rowcheck:last-child{border:0}.rowcheck .name{font-size:13px;font-weight:800}.opts{display:flex;gap:12px;flex-wrap:wrap;font-size:12px}.opts label{white-space:nowrap;cursor:pointer}.opts input{accent-color:var(--mint)}.btn{background:#fff;border:1px solid #c8d9d1;color:#22594e;padding:10px 15px;border-radius:10px;font-weight:800}.btn:hover{border-color:var(--mint)}.btn.main{background:var(--mint);border-color:var(--mint);color:#fff}.btn:disabled{opacity:.5;cursor:wait}.actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.sticky{position:sticky;top:15px}.summary-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.summary-card{padding:12px;border-radius:12px;border:1px solid var(--line);background:#fff;cursor:pointer;text-align:left}.summary-card.active{border-color:#0a8870;background:#e5f4ed}.summary-card b{display:block;font-size:13px}.summary-card small{display:block;color:var(--muted);margin-top:3px;font-size:11px}.viewtext{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;color:#314c4b}.muted{color:#93a6a2!important;font-style:italic}.preview-content{background:#f6f9f7;border:1px solid #e1ebe5;padding:16px;border-radius:12px;margin-top:12px;max-height:75vh;overflow:auto}.preview-content strong{font-size:13px}.preview-content p{margin:4px 0 14px}.subhead{font-weight:800;border-bottom:1px solid #dae9e1;padding-bottom:7px;margin:0 0 10px}.diag-tags{display:flex;gap:5px;flex-wrap:wrap}.diag-tags span{font-size:11px;background:#e5efe9;border-radius:6px;padding:4px 7px}.divider{height:1px;background:#e5ece8;margin:16px 0}.callout{font-size:12px;background:#eaf5f2;border:1px solid #c3e3d6;border-radius:11px;padding:12px;line-height:1.7}.warning{background:#fff7eb;border-color:#ebd5b7;color:#795319}.setup{margin-top:17px}.setup summary{cursor:pointer;font-weight:800;padding:4px 0}.setup-grid{display:grid;gap:10px;margin-top:13px}.code{font:12px/1.5 Consolas,monospace;white-space:pre-wrap;background:#0e292c;color:#d5efea;padding:13px;border-radius:9px;max-height:180px;overflow:auto}.status{font-size:12px;color:var(--muted)}footer{text-align:center;margin:28px 0;color:#6b8380;font-size:12px}@media(max-width:920px){.layout{grid-template-columns:1fr}.sticky{position:static}.preview-content{max-height:none}}@media(max-width:530px){.panel{padding:17px}.rowcheck{grid-template-columns:1fr}.summary-grid{gap:5px}.summary-card{padding:8px}.topbar{align-items:flex-start}}
+
+/* Main worksheet tabs */
+.sheet-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 18px;align-items:stretch}
+.sheet-tab{width:100%;min-width:0;min-height:67px;display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;padding:14px 10px;border:1px solid var(--line);background:#fff;border-radius:12px;color:var(--muted);font-weight:900;letter-spacing:.04em;box-shadow:var(--shadow)}
+.sheet-tab[aria-selected="true"]{background:#087968;color:#fff;border-color:#087968}
+.sheet-tab:focus-visible{outline:3px solid #85d8ba;outline-offset:2px}
+.sheet-page[hidden]{display:none!important}
+#page-activity .layout{display:block;max-width:900px;margin:0 auto}
+#page-results{max-width:1000px;margin:0 auto 24px}
+#page-results .results-panel{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+#page-results .panel{margin:0}
+.global-team{background:#fff;border:1px solid var(--line);padding:13px 17px;border-radius:14px;margin-bottom:16px;display:flex;gap:13px;align-items:center;flex-wrap:wrap}
+.global-team[hidden]{display:none!important}.global-team .chips{flex:1}
+@media(max-width:530px){.sheet-tabs{gap:5px}.sheet-tab{padding:10px 5px;font-size:12px;min-height:72px}.sheet-tab span{display:block;width:100%;font-size:10px!important;line-height:1.3}.global-team{align-items:flex-start}}
+@media print{.sheet-tabs,.global-team{display:none!important}.sheet-page[hidden]{display:block!important}}
+
+/* DISCUSSION vote — full width, above free-response questions */
+.poll-panel{margin-bottom:18px;background:#fff;border:1px solid #cde2d8;border-radius:17px;padding:22px;box-shadow:var(--shadow)}
+.poll-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.poll-heading h2{margin:4px 0;font-size:20px;letter-spacing:-.035em}
+.poll-choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.poll-choice{min-height:91px;border:2px solid #d8e6e0;border-radius:13px;background:#f9fcfa;display:flex;align-items:center;justify-content:center;gap:10px;color:#1b4942;font-weight:850;font-size:19px;transition:background .15s,border-color .15s;box-shadow:none}
+.poll-choice svg{width:25px;height:25px;flex-shrink:0}
+.poll-choice.selected{border-color:#087968;background:#e5f6ec;box-shadow:0 0 0 2px #12aa8520}
+.poll-choice:focus-visible{outline:3px solid #73cfae;outline-offset:2px}
+.poll-results{border-radius:13px;background:#f3f8f5;padding:16px 17px;border:1px solid #e0ebe5}
+.poll-metric{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:11px 0 4px;font-size:13px}
+.poll-metric strong{font-size:14px}
+.poll-track{height:15px;background:#e2eae6;border-radius:100px;overflow:hidden}
+.poll-fill{height:100%;width:0%;border-radius:100px;background:#0b8976;transition:width .4s ease}
+.poll-fill.vr{background:#557bb5}
+.poll-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:15px}
+.poll-bottom .mini{flex:1}
+@media(max-width:530px){.poll-panel{padding:17px}.poll-choice{min-height:74px;font-size:16px}.poll-heading h2{font-size:18px}}
+@media print{.poll-choice-grid{display:none}}
+</style></head><body>
+<header><div class="eyebrow">XR SEMINAR · COLLABORATIVE WORKSHEET</div><h1>수어 학습 매체 설계 실습</h1><p>토론하고, 1시간 이내의 학습 활동을 설계하고, 다른 팀과 결과를 공유하세요.</p></header>
+<div class="wrap">
+<div class="topbar"><div class="fieldinline"><span class="tag" id="connectionBadge">오프라인 미리보기</span><span class="mini" id="syncStatus">현재 브라우저에서만 임시 저장</span></div><div class="fieldinline"><label for="room" class="mini"><b>수업방 코드</b></label><input type="text" id="room" class="pill" style="width:145px" value="XR-SEMINAR" maxlength="35" aria-label="수업방 코드"><button class="btn" id="refresh">결과 새로고침</button></div></div>
+<div class="global-team" id="activityTeamSelector" hidden><div><strong>작성 팀 선택</strong><div class="mini">ACTIVITY 작성에만 적용돼요. DISCUSSION 투표는 팀과 무관하게 개인별로 집계돼요.</div></div><div class="chips" id="teamPicker"><button class="team-btn active" data-team="1">1팀 · 시니어</button><button class="team-btn" data-team="2">2팀 · 초등교사</button><button class="team-btn" data-team="3">3팀 · 관광·서비스직</button></div>
+<div class="callout" id="teamAssignment" style="margin-top:13px">1팀 · 학습자 대상: 시니어 학습자</div></div>
+<div class="sheet-tabs" role="tablist" aria-label="워크시트 활동 선택"><button type="button" class="sheet-tab" id="tab-discussion" role="tab" aria-controls="page-discussion" aria-selected="true" tabindex="0" data-sheet-tab="discussion">DISCUSSION <span style="font-weight:500;font-size:12px">· 토론</span></button><button type="button" class="sheet-tab" id="tab-activity" role="tab" aria-controls="page-activity" aria-selected="false" tabindex="-1" data-sheet-tab="activity">ACTIVITY <span style="font-weight:500;font-size:12px">· 활동 설계</span></button><button type="button" class="sheet-tab" id="tab-results" role="tab" aria-controls="page-results" aria-selected="false" tabindex="-1" data-sheet-tab="results">GROUP RESULTS <span style="font-weight:500;font-size:12px">· 다른 팀 보기</span></button></div>
+<div id="page-discussion" class="sheet-page" role="tabpanel" aria-labelledby="tab-discussion"><div style="max-width:860px;margin:0 auto 20px">
+<section class="poll-panel" aria-labelledby="pollTitle">
+  <div class="poll-heading"><div><span class="number">QUICK POLL · 매체 체험 결과</span><h2 id="pollTitle">어떤 매체로 수어를 배우는 것이 더 효과적이었나요?</h2></div><span class="tag" id="pollTotal">0명 참여</span></div>
+  <p class="desc" style="margin:7px 0 0">영상을 활용한 학습과 VR을 활용한 학습을 비교해 선택해 보세요. 팀 구분 없이 개인별로 투표해요. 한 브라우저에서 한 표씩 참여하며, 선택을 바꾸면 기존 표가 수정돼요.</p>
+  <div class="poll-choice-grid" role="group" aria-label="더 효과적이었다고 느낀 학습 매체">
+    <button class="poll-choice" id="pollVideo" type="button" aria-pressed="false" data-poll-choice="video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 8 6 4-6 4z"/></svg> 영상</button>
+    <button class="poll-choice" id="pollVr" type="button" aria-pressed="false" data-poll-choice="vr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="10" rx="4"/><path d="M7 12h2m6 0h2M2 12l-1-2m21 2 1-2"/></svg> VR</button>
+  </div>
+  <div class="poll-results" aria-live="polite" aria-atomic="true">
+    <div class="poll-metric"><strong>영상</strong><span id="pollVideoCount">0표 · 0%</span></div>
+    <div class="poll-track" role="img" aria-label="영상 선택 비율"><div class="poll-fill" id="pollVideoBar"></div></div>
+    <div class="poll-metric"><strong>VR</strong><span id="pollVrCount">0표 · 0%</span></div>
+    <div class="poll-track" role="img" aria-label="VR 선택 비율"><div class="poll-fill vr" id="pollVrBar"></div></div>
+    <div class="poll-bottom"><span class="mini" id="pollStatus">선택하면 결과가 바로 반영돼요. 다른 기기 간 공유는 온라인 저장소 연결이 필요합니다.</span><button type="button" class="btn" id="pollRefresh">투표 결과 새로고침</button></div>
+  </div>
+</section>
+<section class="panel"><div class="sectiontop"><span class="number">DISCUSSION</span><span class="tag gray">짝·팀 토론</span></div><h2>1. 매체 체험 후 토론</h2><p class="desc">영상·AR에서 실재감과 공동실재감, 학습자의 행위주체성이 어떻게 나타날 수 있는지 논의해 보세요. 아래 서술형 답변은 ACTIVITY에서 선택한 팀의 작성 내용에 포함됩니다.</p>
+<div class="callout"><b>개념 참고</b> · 실재감: 매체를 통해 상황이나 대상이 실제로 존재하는 듯 느끼는 정도. 공동실재감(공동 현존감): 매체를 통해 타인과 함께 존재하고 상호작용한다고 느끼는 정도. 행위주체성: 학습자가 자신의 행동을 선택·조절하고 그 결과에 영향을 미칠 수 있다고 느끼는 정도.</div>
+<div class="q"><p>① 비대면 영상 기반 수어 학습에서 실재감이나 공동실재감을 느낄 수 있을까요? 있다면 어떻게 설계할 수 있을까요?</p><textarea data-field="discussion_video" placeholder="팀에서 논의한 내용을 입력하세요."></textarea></div>
+<div class="q"><p>② AR을 활용한 수어 학습에서 실재감이나 공동실재감을 느낄 수 있을까요? 있다면 어떻게 설계할 수 있을까요?</p><textarea data-field="discussion_ar" placeholder="팀에서 논의한 내용을 입력하세요."></textarea></div>
+<div class="q"><p>③ 수어 학습에서 스스로 동작을 통제하고 상호작용하는 행위주체성이 왜 중요할까요?</p><textarea data-field="discussion_agency" placeholder="팀에서 논의한 내용을 입력하세요."></textarea></div></section>
+<div class="actions" style="margin-top:14px"><button type="button" class="btn main" id="goActivity">ACTIVITY로 이동 →</button></div></div></div>
+<div id="page-activity" class="sheet-page" role="tabpanel" aria-labelledby="tab-activity" hidden><div class="layout"><div class="stack"><section class="panel"><div class="sectiontop"><span class="number">ACTIVITY DESIGN</span><span class="tag">60분 이내 수업</span></div><h2>2. 수어 학습 활동 설계</h2><p class="desc">자신의 팀을 선택하고 대상 학습자에 적합한 매체 기반 수어 수업을 설계해 보세요.</p>
+<p class="help">위에서 선택한 팀의 교수설계안을 작성합니다.</p>
+<label class="label" for="teamName">팀 이름 또는 발표자 (선택)</label><input id="teamName" type="text" data-field="team_name" placeholder="예: 1팀 / 조원 이름">
+<div class="choose"><div><label class="label" for="goal">학습 목표</label><textarea id="goal" data-field="goal" placeholder="수업 후 학습자가 할 수 있어야 하는 것은?" style="min-height:98px"></textarea></div><div><label class="label" for="medium">매체 선택</label><select id="medium" data-field="medium"><option value="">선택</option><option>영상</option><option>AR</option><option>VR</option><option>생성형 AI</option><option>혼합 매체</option><option>기타</option></select><label class="label" for="phrase">학습 표현</label><input id="phrase" type="text" data-field="phrase" placeholder="예: 무엇을 도와드릴까요?"></div></div>
+<h3>Part 1. 학습 활동 설계</h3><label class="label" for="intro">① 도입 — 학습자에게 어떻게 소개할까요?</label><textarea id="intro" data-field="intro" placeholder="첫 번째 문장 / 도입 활동"></textarea>
+<label class="label" for="practice">② 연습 — 학습자는 무엇을 해 볼까요?</label><textarea id="practice" data-field="practice" placeholder="두 번째 문장 / 연습 활동"></textarea>
+<label class="label" for="feedback">③ 피드백 — 무엇을 어떻게 확인할까요?</label><textarea id="feedback" data-field="feedback" placeholder="세 번째 문장 / 피드백 활동"></textarea>
+<label class="label" for="affordance">매체 어포던스 활용</label><textarea id="affordance" data-field="affordance" placeholder="선택한 매체 고유의 어포던스를 어떻게 극대화하나요?"></textarea>
+<label class="label" for="limits">설계의 한계 및 보완점</label><textarea id="limits" data-field="limits" placeholder="기술적 한계와 교수적 한계, 이를 보완할 방법을 적어 주세요."></textarea></section>
+<section class="panel"><div class="sectiontop"><span class="number">SELF-DIAGNOSIS</span><span class="tag gray">설계 후 체크</span></div><h2>3. 매체 특성 사후 진단</h2><p class="desc">우리 팀의 설계에서 아래 요소가 얼마나 고려·반영되었는지 표시해 보세요.</p><div class="diagnostic" id="diagnostics"></div>
+<label class="label" for="reflection">우리 조가 설계 과정에서 가장 중요하게 고려한 요소는?</label><textarea id="reflection" data-field="reflection" placeholder="어떤 요소를 왜 우선적으로 고려했는지 적어 주세요."></textarea>
+<div class="divider"></div><div class="actions"><button class="btn main" id="save">팀 결과 공유하기</button><button class="btn" id="export">내 팀 작성 내용 내려받기</button><span class="status" id="saveStatus">입력 내용은 이 브라우저에 임시 저장돼요.</span></div>
+<div class="callout warning" style="margin-top:14px">이 페이지는 실습용입니다. 다른 팀의 실시간 결과를 보려면 GROUP RESULTS 탭의 ‘공유 연결 설정’에서 동일한 온라인 저장소를 연결하고 웹주소로 배포해야 합니다. 참여자가 팀을 자유롭게 선택할 수 있으므로 민감한 개인정보는 입력하지 마세요.</div></section>
+</div></div></div>
+<div id="page-results" class="sheet-page" role="tabpanel" aria-labelledby="tab-results" hidden><div class="results-panel">
+<section class="panel"><div class="sectiontop"><span class="number">SHARED WORK</span><span class="tag" id="publishedCount">0 / 3팀 공유</span></div><h2>다른 팀의 설계 보기</h2><p class="desc">수업방의 팀별 답변을 함께 보며 비교하고 발표할 수 있어요.</p>
+<div class="summary-grid" id="teamCards"></div><div id="preview" class="preview-content" aria-live="polite"></div><div class="actions" style="margin-top:12px"><button class="btn" id="copySummary">선택한 팀의 요약 복사</button><button class="btn" id="print">인쇄하기</button></div></section>
+<details class="panel setup" id="settings"><summary>⚙ 공유 연결 설정 (진행자용)</summary><div class="setup-grid"><p class="help" style="margin:0">이 HTML은 오프라인에서도 작성할 수 있어요. <b>서로 다른 컴퓨터에서 실시간으로 결과를 공유</b>하려면 Supabase 프로젝트를 한 번 연결해 주세요. 서버 연결 후 작성 결과는 약 5초마다, 투표 결과는 약 3초마다 새로 불러옵니다.</p>
+<label class="label" for="supaUrl">Supabase 프로젝트 URL</label><input type="url" id="supaUrl" placeholder="https://xxxxx.supabase.co">
+<label class="label" for="supaKey">Supabase Publishable key (또는 이전 anon 키)</label><input type="text" id="supaKey" placeholder="sb_publishable_... 또는 eyJ...">
+<div class="actions"><button class="btn main" id="connect">연결하고 결과 불러오기</button><button class="btn" id="disconnect">연결 해제</button></div><div class="status" id="setupStatus">공유 저장소가 연결되지 않았어요.</div>
+<p class="help">Supabase SQL Editor에서 함께 제공한 <b>setup.sql</b> 내용을 실행해 설계안·투표 테이블을 만든 뒤, Project URL 및 <b>공개 키만</b> 여기에 입력하세요. <b>service_role / secret key는 절대 넣으면 안 돼요.</b> 이 수업용 설정은 같은 테이블의 데이터가 공개적으로 읽기·수정 가능하도록 허용합니다. 비공개 자료에는 사용하지 마세요.</p>
+</div></details>
+</div></div>
+<footer>수어 학습 매체 설계 실습 · 영상 / AR / VR / 생성형 AI · 협력 워크시트</footer></div>
+<script>
+(()=>{'use strict';
+const TEAM={1:'시니어 학습자 (senior learners)',2:'초등교사 (primary school teachers)',3:'관광·서비스직 종사자 (hospitality workers)'};
+const diagnostics=[['immersion','몰입도 수준',['낮음','중간','높음']],['presence','실재감',['낮음','중간','높음']],['copresence','공동실재감',['낮음','중간','높음']],['embodiment','체화 수준',['낮음','중간','높음']],['gesture_match','제스처 일치성',['낮음','중간','높음']],['gesture_range','제스처 크기',['작음 (손가락/손목)','중간 (팔/상체)','큼 (전신)']],['gesture_presence','동작이 유발하는 실재감',['낮음','중간','높음']],['agency','행위주체성',['낮음','중간','높음']]];
+const fields=['discussion_video','discussion_ar','discussion_agency','team_name','goal','medium','phrase','intro','practice','feedback','affordance','limits','reflection'];
+const el=id=>document.getElementById(id);let team='1',viewTeam='1',records={},editing=false,connected=false,refreshing=false,latestLoad=0;
+const KEY='ksl-xr-workshop-v1';let config={url:'',key:''};let room='XR-SEMINAR';
+const initial=()=>({});
+function getStore(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch{return {}}}
+function persistStore(s){try{localStorage.setItem(KEY,JSON.stringify(s))}catch{}}
+let store=getStore();if(store.config)config=store.config;if(store.room)room=store.room; if(store.records)records=store.records;
+function persist(){store={config,room,records,team};persistStore(store)}
+function getDraft(t){return records[t]?.draft||{}}
+function setDraft(t,data){records[t]??={};records[t].draft=data;persist()}
+function safe(str){return String(str??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function renderDiagnostics(){el('diagnostics').innerHTML=diagnostics.map(([id,name,opts])=>`<div class="rowcheck"><div class="name">${safe(name)}</div><div class="opts">${opts.map((o,i)=>`<label><input type="radio" name="d_${id}" value="${i}" data-diag="${id}"> ${safe(o)}</label>`).join('')}</div></div>`).join('');document.querySelectorAll('[data-diag]').forEach(input=>input.addEventListener('change',onInput))}
+function currentData(){let data={};for(const k of fields){let item=document.querySelector('[data-field="'+k+'"]');data[k]=item?.value||''}data.diagnostics={};for(const [id] of diagnostics){let selected=document.querySelector('input[name="d_'+id+'"]:checked');data.diagnostics[id]=selected?.value??''}return data}
+function fillForm(data){for(const k of fields){let item=document.querySelector('[data-field="'+k+'"]');if(item)item.value=data[k]??''}document.querySelectorAll('[data-diag]').forEach(x=>x.checked=(data.diagnostics?.[x.dataset.diag]===x.value))}
+function onInput(){setDraft(team,currentData());el('saveStatus').textContent='작성 중 · 이 브라우저에 임시 저장됨';}
+function changeTeam(next){if(team===next)return;onInput();team=next;document.querySelectorAll('[data-team]').forEach(b=>b.classList.toggle('active',b.dataset.team===team));el('teamAssignment').textContent=team+'팀 · 학습자 대상: '+TEAM[team];fillForm(getDraft(team));persist()}
+function asView(t){const obj=records[t]?.published;return obj&&Object.keys(obj).length?obj:null}
+function renderRight(){let count=[1,2,3].filter(t=>asView(t)).length;el('publishedCount').textContent=count+' / 3팀 공유';el('teamCards').innerHTML=[1,2,3].map(t=>{let d=asView(t);return `<button class="summary-card ${viewTeam===String(t)?'active':''}" data-view="${t}"><b>${t}팀</b><small>${d?'작성 내용 보기':'공유 대기'}</small></button>`}).join('');document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{viewTeam=b.dataset.view;renderRight()});let d=asView(viewTeam);if(!d){el('preview').innerHTML=`<div class="subhead">${viewTeam}팀 · ${TEAM[viewTeam]}</div><p class="muted">아직 공유된 결과가 없어요.</p><p class="help">왼쪽에서 팀을 선택해 내용을 작성하고 ‘팀 결과 공유하기’를 눌러 주세요.</p>`;return}
+const line=(k,name)=>`<strong>${name}</strong><p class="viewtext ${d[k]?'':'muted'}">${d[k]?safe(d[k]):'미작성'}</p>`;
+const chips=diagnostics.filter(([id])=>d.diagnostics?.[id]!==undefined&&d.diagnostics[id]!=='').map(([id,name,opts])=>`<span>${safe(name)}: ${safe(opts[Number(d.diagnostics[id])]||'—')}</span>`).join('');
+el('preview').innerHTML=`<div class="subhead">${viewTeam}팀 · ${safe(TEAM[viewTeam])}</div>${d.team_name?`<p class="mini">${safe(d.team_name)}</p>`:''}${line('goal','학습 목표')}${line('medium','활용 매체')}${line('phrase','학습 표현')}<div class="divider"></div><div class="subhead">토론</div>${line('discussion_video','① 영상 실재감·공동실재감')}${line('discussion_ar','② AR 실재감·공동실재감')}${line('discussion_agency','③ 행위주체성')}<div class="divider"></div><div class="subhead">학습 활동 설계</div>${line('intro','도입')}${line('practice','연습')}${line('feedback','피드백')}${line('affordance','매체 어포던스')}${line('limits','한계·보완점')}<div class="divider"></div><div class="subhead">사후 진단</div><div class="diag-tags">${chips||'<span>진단 미작성</span>'}</div><br>${line('reflection','우선 고려한 요소')}${records[viewTeam]?.updated?`<p class="mini">최근 공유: ${new Date(records[viewTeam].updated).toLocaleString('ko-KR')}</p>`:''}`;
+}
+function summaryText(t){let d=asView(t);if(!d)return t+'팀 결과 없음';return `${t}팀 — ${TEAM[t]}\n학습 목표: ${d.goal||''}\n매체: ${d.medium||''}\n학습 표현: ${d.phrase||''}\n\n[토론]\n영상: ${d.discussion_video||''}\nAR: ${d.discussion_ar||''}\n행위주체성: ${d.discussion_agency||''}\n\n[활동]\n도입: ${d.intro||''}\n연습: ${d.practice||''}\n피드백: ${d.feedback||''}\n매체 어포던스: ${d.affordance||''}\n한계·보완: ${d.limits||''}\n\n[진단]\n`+diagnostics.map(([id,name,options])=>`${name}: ${options[Number(d.diagnostics?.[id])]||'미응답'}`).join('\n')+`\n\n주요 고려 요소: ${d.reflection||''}`}
+function setStatus(txt,type='gray'){el('syncStatus').textContent=txt;el('connectionBadge').textContent=connected?'온라인 공유 연결됨':'오프라인 미리보기';el('connectionBadge').className='tag '+(connected?'':'orange');}
+function request(path,options={}){let base=config.url.replace(/\/+$/,'');return fetch(base+'/rest/v1/'+path,{...options,headers:{'apikey':config.key,...(config.key.startsWith('sb_publishable_')?{}:{'Authorization':'Bearer '+config.key}),'Content-Type':'application/json',...(options.headers||{})}}).then(async r=>{if(!r.ok){let str=await r.text();throw Error(r.status+' '+str.slice(0,180))}return r.status===204?null:r.json()})}
+function pathRows(){return 'ksl_workshop_responses?room_code=eq.'+encodeURIComponent(room)+'&select=team_id,payload,updated_at'}
+async function fetchRemote(){if(!connected||refreshing)return;refreshing=true;try{let arr=await request(pathRows());for(const item of arr){let t=String(item.team_id);if(!['1','2','3'].includes(t))continue;records[t]??={};records[t].published=item.payload;records[t].updated=item.updated_at;}for(const t of ['1','2','3']){if(!arr.some(x=>String(x.team_id)===t)){if(records[t]){delete records[t].published;delete records[t].updated}}}latestLoad=Date.now();setStatus('온라인 동기화됨 · '+new Date().toLocaleTimeString('ko-KR'));persist();renderRight()}catch(err){setStatus('동기화 실패: '+err.message);el('setupStatus').textContent='오류: '+err.message}finally{refreshing=false}}
+async function connect(){if(!/^https:\/\/[a-z0-9.-]+\.supabase\.co\/?$/i.test(config.url)||config.key.length<15){el('setupStatus').textContent='URL 또는 공개 키 형식이 올바르지 않아요.';return}connected=false;el('setupStatus').textContent='연결 확인 중…';try{await request(pathRows());connected=true;await fetchRemote();el('setupStatus').textContent='연결 완료. 같은 수업방 코드로 설계안과 개인 투표 결과를 함께 확인할 수 있어요.';persist()}catch(e){connected=false;setStatus('온라인 연결 실패 · 로컬 모드');el('setupStatus').textContent='연결 실패: '+e.message}}
+function publishLocal(){records[team]??={};records[team].published=currentData();records[team].updated=new Date().toISOString();records[team].draft=currentData();persist();renderRight()}
+async function save(){el('save').disabled=true;el('saveStatus').textContent=connected?'온라인 저장 중…':'현재 브라우저에만 결과 게시 중…';try{let data=currentData();setDraft(team,data);if(connected){await request('ksl_workshop_responses?on_conflict=room_code,team_id',{method:'POST',headers:{'Prefer':'resolution=merge-duplicates,return=representation'},body:JSON.stringify({room_code:room,team_id:Number(team),payload:data})});await fetchRemote();el('saveStatus').textContent='온라인에 공유 완료! 다른 팀에서도 볼 수 있어요.'}else{publishLocal();el('saveStatus').textContent='이 브라우저에만 게시했어요. 다른 기기와 공유하려면 온라인 저장소를 연결해 주세요.'}}catch(e){el('saveStatus').textContent='저장 실패: '+e.message}finally{el('save').disabled=false}}
+function download(){let payload={team,room,exported_at:new Date().toISOString(),content:currentData()};let blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`수어_활동_${team}팀_${room}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+
+// Quick poll: one pseudonymous browser ID per room; no names/IP stored in vote payload.
+const POLL_KEY='ksl-xr-poll-v1';
+let pollVotes={}, pollPending=false, pollLoading=false, pollLastRoom=room;
+function pollStore(){try{return JSON.parse(localStorage.getItem(POLL_KEY)||'{}')}catch{return {}}}
+function pollPersist(){try{localStorage.setItem(POLL_KEY,JSON.stringify(pollVotes))}catch{}}
+function pollUuid(){if(window.crypto?.randomUUID)return crypto.randomUUID();return 'id-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2)}
+let pollClientId;
+try{pollClientId=localStorage.getItem('ksl-xr-poll-client')||pollUuid();localStorage.setItem('ksl-xr-poll-client',pollClientId)}catch{pollClientId=pollUuid()}
+let pollRows=[];
+function pollRoom(){return pollVotes[room]||{}}
+function pollSelection(){return pollRoom()[pollClientId]||''}
+function pollSetStatus(msg){el('pollStatus').textContent=msg}
+function pollDraw(){
+ const rows=Object.entries(pollRoom());
+ const video=rows.filter(([,v])=>v==='video').length;
+ const vr=rows.filter(([,v])=>v==='vr').length;
+ const total=video+vr;
+ el('pollTotal').textContent=total+'명 참여';
+ el('pollVideoCount').textContent=video+'표 · '+(total?Math.round(100*video/total):0)+'%';
+ el('pollVrCount').textContent=vr+'표 · '+(total?Math.round(100*vr/total):0)+'%';
+ el('pollVideoBar').style.width=(total?100*video/total:0)+'%';
+ el('pollVrBar').style.width=(total?100*vr/total:0)+'%';
+ for(const choice of ['video','vr']){
+  const b=el(choice==='video'?'pollVideo':'pollVr');
+  b.classList.toggle('selected',pollSelection()===choice);
+  b.setAttribute('aria-pressed',String(pollSelection()===choice));
+ }
+}
+function pollPath(){return 'ksl_workshop_votes?room_code=eq.'+encodeURIComponent(room)+'&select=participant_id,choice'}
+async function pollFetch(){
+ if(!connected||pollLoading)return;
+ pollLoading=true;
+ const fetchedRoom=room;
+ try{
+  const items=await request(pollPath());
+  if(room!==fetchedRoom)return;
+  const next={};
+  for(const row of items){if(['video','vr'].includes(row.choice))next[row.participant_id]=row.choice}
+  // Do not overwrite the UI while an in-flight vote from this browser is pending.
+  if(pollPending&&pollSelection())next[pollClientId]=pollSelection();
+  pollVotes[room]=next;pollPersist();pollDraw();
+  if(!pollPending)pollSetStatus('온라인 공유 결과 · 약 3초마다 자동 갱신 · 최근 갱신 '+new Date().toLocaleTimeString('ko-KR'));
+ }catch(e){pollSetStatus('투표 동기화 오류: '+e.message+' · setup.sql 실행 여부를 확인하세요.')}
+ finally{pollLoading=false}
+}
+let pollSerial=Promise.resolve();
+function pollVote(choice){
+ if(!['video','vr'].includes(choice))return;
+ pollVotes[room]??={};pollVotes[room][pollClientId]=choice;pollPersist();pollDraw();
+ if(!connected){pollSetStatus('선택 반영됨 · 이 기기에서만 집계 중 (공유 연결 시 다른 팀과 함께 볼 수 있어요)');return}
+ const voteRoom=room;
+ pollPending=true;pollSetStatus('선택 반영됨 · 온라인 투표 저장 중…');
+ pollSerial=pollSerial.catch(()=>{}).then(async()=>{
+  await request('ksl_workshop_votes?on_conflict=room_code,participant_id',{
+   method:'POST',headers:{Prefer:'resolution=merge-duplicates,return=representation'},
+   body:JSON.stringify({room_code:voteRoom,participant_id:pollClientId,choice})
+  });
+ }).then(async()=>{pollPending=false;await pollFetch()}).catch(e=>{pollPending=false;pollSetStatus('선택은 이 브라우저에 반영됐지만 온라인 저장 실패: '+e.message)});
+}
+for(const b of document.querySelectorAll('[data-poll-choice]'))b.addEventListener('click',()=>pollVote(b.dataset.pollChoice));
+el('pollRefresh').addEventListener('click',()=>{if(connected)pollFetch();else{pollVotes=pollStore();pollDraw();pollSetStatus('로컬 결과 새로고침 완료 · 다른 기기와 합산하려면 온라인 공유 연결이 필요해요')}});
+window.addEventListener('storage',e=>{if(e.key===POLL_KEY){pollVotes=pollStore();pollDraw()}});
+// Attach vote syncing to the same connection and room controls as group responses.
+const originalConnect=connect;
+connect=async function(){await originalConnect();if(connected)await pollFetch()};
+const originalFetchRemote=fetchRemote;
+fetchRemote=async function(){await originalFetchRemote();if(connected&&Date.now()-pollLastFetch>2500){pollLastFetch=Date.now();await pollFetch()}};
+let pollLastFetch=0;
+pollVotes=pollStore();pollDraw();
+setInterval(()=>{if(connected&&document.visibilityState==='visible')pollFetch()},3000);
+
+renderDiagnostics();for(const elmt of document.querySelectorAll('[data-field]'))elmt.addEventListener('input',onInput);el('teamPicker').onclick=e=>{let b=e.target.closest('[data-team]');if(b)changeTeam(b.dataset.team)};
+el('room').value=room;el('room').onchange=()=>{room=(el('room').value.trim().replace(/[^\w가-힣-]/g,'-').slice(0,35)||'XR-SEMINAR');el('room').value=room;persist();if(connected)fetchRemote()};
+el('supaUrl').value=config.url;el('supaKey').value=config.key;el('connect').onclick=()=>{config={url:el('supaUrl').value.trim(),key:el('supaKey').value.trim()};persist();connect()};el('disconnect').onclick=()=>{connected=false;config={url:'',key:''};el('supaUrl').value='';el('supaKey').value='';persist();setStatus('연결 해제됨 · 임시 저장만 가능');el('setupStatus').textContent='연결 해제됨'};
+el('refresh').onclick=()=>connected?Promise.all([fetchRemote(),pollFetch()]):(renderRight(),pollDraw());el('save').onclick=save;el('export').onclick=download;el('copySummary').onclick=async()=>{let s=summaryText(viewTeam);try{await navigator.clipboard.writeText(s);el('copySummary').textContent='복사 완료';setTimeout(()=>el('copySummary').textContent='선택한 팀의 요약 복사',1600)}catch{alert('복사할 내용을 선택할 수 없어요. HTTPS 환경에서 다시 시도하세요.')}};el('print').onclick=()=>window.print();
+team=(store.team&&TEAM[store.team])?store.team:'1';document.querySelectorAll('[data-team]').forEach(b=>b.classList.toggle('active',b.dataset.team===team));el('teamAssignment').textContent=team+'팀 · 학습자 대상: '+TEAM[team];fillForm(getDraft(team));renderRight();setStatus('현재 브라우저에서만 임시 저장');
+if(config.url&&config.key){connected=true;fetchRemote()};setInterval(()=>{if(connected&&document.visibilityState==='visible')fetchRemote()},5000);
+
+const originalRoomChange=el('room').onchange;
+el('room').onchange=()=>{originalRoomChange();pollLastRoom=room;pollDraw();if(connected)pollFetch();else pollSetStatus('로컬 투표 결과 · 수업방 코드 기준으로 구분됩니다.')};
+const originalDisconnect=el('disconnect').onclick;
+el('disconnect').onclick=()=>{originalDisconnect();pollVotes=pollStore();pollDraw();pollSetStatus('공유 연결이 해제되어 이 기기에서만 집계합니다.')};
+
+function switchSheetTab(which){
+ const tab=['discussion','activity','results'].includes(which)?which:'discussion';
+ for(const name of ['discussion','activity','results']){
+  const active=name===tab;
+  const b=document.getElementById('tab-'+name);
+  const page=document.getElementById('page-'+name);
+  b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1;page.hidden=!active;
+ }
+ document.getElementById('activityTeamSelector').hidden=(tab!=='activity');
+ try{sessionStorage.setItem('ksl-sheet-current-tab',tab)}catch{}
+}
+for(const b of document.querySelectorAll('[data-sheet-tab]')){
+ b.addEventListener('click',()=>switchSheetTab(b.dataset.sheetTab));
+ b.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+   e.preventDefault();const order=['discussion','activity','results']; const i=order.indexOf(b.dataset.sheetTab); const next=order[(i+(e.key==='ArrowRight'?1:-1)+order.length)%order.length];
+   switchSheetTab(next);document.getElementById('tab-'+next).focus();
+  }
+ });
+}
+document.getElementById('goActivity').addEventListener('click',()=>{switchSheetTab('activity');document.getElementById('tab-activity').focus()});
+try{switchSheetTab(sessionStorage.getItem('ksl-sheet-current-tab')||'discussion')}catch{switchSheetTab('discussion')}
+})();</script></body></html>
